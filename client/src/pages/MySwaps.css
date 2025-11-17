@@ -1,0 +1,73 @@
+.my-swaps {
+  padding: 2rem 0;
+  min-height: 100vh;
+}
+
+.swaps-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.swaps-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.swaps-header p {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.coming-soon {
+  background-color: white;
+  padding: 3rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.coming-soon-content h3 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #4361ee;
+}
+
+.coming-soon-content p {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.coming-soon-content ul {
+  text-align: left;
+  max-width: 400px;
+  margin: 0 auto 2rem auto;
+  color: #666;
+}
+
+.coming-soon-content li {
+  margin-bottom: 0.5rem;
+}
+
+.not-logged-in {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: #666;
+}
+
+.not-logged-in h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+  .coming-soon {
+    padding: 2rem;
+  }
+  
+  .coming-soon-content ul {
+    text-align: center;
+  }
+}

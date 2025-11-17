@@ -1,0 +1,149 @@
+.skill-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.skill-header {
+  padding: 1.5rem;
+  background-color: #4361ee;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.skill-icon {
+  font-size: 1.5rem;
+}
+
+.skill-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.skill-body {
+  padding: 1.5rem;
+}
+
+.skill-user {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.user-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #4cc9f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.skill-user h4 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0.2rem 0 0 0;
+}
+
+.skill-description {
+  color: #555;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.skill-level {
+  margin-bottom: 1rem;
+}
+
+.level-badge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.level-beginner {
+  background-color: #e9f7ef;
+  color: #27ae60;
+}
+
+.level-intermediate {
+  background-color: #e8f4fd;
+  color: #2980b9;
+}
+
+.level-advanced {
+  background-color: #fef5e7;
+  color: #f39c12;
+}
+
+.level-expert {
+  background-color: #fbeeee;
+  color: #e74c3c;
+}
+
+.user-stats {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #4361ee;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.skill-actions {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.skill-actions .btn {
+  flex: 1;
+  text-align: center;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .skill-actions {
+    flex-direction: column;
+  }
+}
